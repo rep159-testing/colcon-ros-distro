@@ -29,7 +29,7 @@ jobs:
       - run: pip install -e '.[test]' GitPython
       - run: >-
           pip install --force-reinstall --no-deps
-          'git+https://github.com/rep159-testing/rosdistro@feat/rep159-workspace-package'
+          'git+https://github.com/rep159-testing/rosdistro@rep159'
       - run: >-
           python -c "from rosdistro.distribution_file import DistributionFile;
           assert hasattr(DistributionFile, 'merge_extends')"
